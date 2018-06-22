@@ -1,0 +1,30 @@
+:toc: macro
+
+:doctype: book
+:reproducible:
+:source-highlighter: rouge
+:listing-caption: Listing
+
+= Devonfw Guide Version 2.4.0
+
+:toc:
+
+:leveloffset: 0
+== Quick Start with Devonfw
+
+:leveloffset: 2
+include::getting-started-what-is-devonfw[What is Devonfw?]
+
+<<<<
+
+include::getting-started-why-should-i-use-devonfw[Why should I use Devonfw?]
+
+<<<<
+
+include::getting-started-download-and-setup[Download and Setup]
+
+<<<<
+
+include::getting-started-running-sample-application[Running your First Application]
+
+<<<<
